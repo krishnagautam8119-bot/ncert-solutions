@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCERT Solutions | Class 9–12</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: #1e40af;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #111827;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    nav button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    nav button:hover {
+      background: #1d4ed8;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 20px auto;
+      padding: 15px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      margin-bottom: 15px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #1e3a8a;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NCERT Solutions</h1>
+  <p>Class 9 to 12 – Physics, Chemistry & Maths</p>
+</header>
+
+<nav>
+  <button onclick="showSection('class9')">Class 9</button>
+  <button onclick="showSection('class10')">Class 10</button>
+  <button onclick="showSection('class11')">Class 11</button>
+  <button onclick="showSection('class12')">Class 12</button>
+</nav>
+
+<div class="container">
+
+  <div id="class9" class="card hidden">
+    <h2>Class 9 NCERT Solutions</h2>
+    <ul>
+      <li>Physics – Motion, Force & Laws, Gravitation</li>
+      <li>Chemistry – Matter in Our Surroundings, Atoms & Molecules</li>
+      <li>Maths – Polynomials, Linear Equations, Triangles</li>
+    </ul>
+    <p><em>Solutions coming soon…</em></p>
+  </div>
+
+  <div id="class10" class="card hidden">
+    <h2>Class 10 NCERT Solutions</h2>
+    <ul>
+      <li>Physics – Light, Electricity, Magnetism</li>
+      <li>Chemistry – Acids, Bases & Salts, Carbon Compounds</li>
+      <li>Maths – Quadratic Equations, Trigonometry</li>
+    </ul>
+    <p><em>Solutions coming soon…</em></p>
+  </div>
+
+  <div id="class11" class="card hidden">
+    <h2>Class 11 NCERT Solutions</h2>
+    <ul>
+      <li>Physics – Laws of Motion, Work Energy Power</li>
+      <li>Chemistry – Thermodynamics, Equilibrium</li>
+      <li>Maths – Limits, Derivatives, Integration</li>
+    </ul>
+    <p><em>Solutions coming soon…</em></p>
+  </div>
+
+  <div id="class12" class="card">
+    <h2>Class 12 NCERT Solutions</h2>
+    <ul>
+      <li>Physics – Electrostatics, Current Electricity, Optics</li>
+      <li>Chemistry – Aldehydes, Ketones, Coordination Compounds</li>
+      <li>Maths – Integrals, Differential Equations, Vectors</li>
+    </ul>
+    <p><em>Solutions coming soon…</em></p>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 NCERT Solutions | Made for Students</p>
+</footer>
+
+<script>
+  function showSection(id) {
+    const sections = document.querySelectorAll('.card');
+    sections.forEach(sec => sec.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+  }
+</script>
+
+</body>
+</html>
